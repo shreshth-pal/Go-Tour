@@ -13,8 +13,13 @@ func hello_world() {
 }
 
 func main() {
-	loop()
-	controlStatement()
+	fmt.Println(singleReturn("Shreshth", "Pal"))
+	fmt.Println(multipleReturn(10))
+	fmt.Println(namedReturn(20))
+	fmt.Println(fibonacci(5))
+
+	// loop()
+	// controlStatement()
 	// array()
 	// slice()
 	// sliceUsingMake()
